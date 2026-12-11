@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""build_all.py — #3143 会员经理速查卡 全量构建：SVG 母版 + 印刷 PDF(CMYK) + 屏幕 PDF(RGB) + PPTX 可编辑源 + 印前截图。
+"""build_all.py — 会员经理速查卡 全量构建：SVG 母版 + 印刷 PDF(CMYK) + 屏幕 PDF(RGB) + PPTX 可编辑源 + 印前截图。
 
 单一元素模型（layout 函数）→ 三个发射器（SVG / reportlab / python-pptx），内容同源 content.py。
 运行环境：D:/tmp/delivery-venvs/2715（reportlab+pymupdf+PIL+python-pptx）。

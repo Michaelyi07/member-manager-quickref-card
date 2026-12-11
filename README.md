@@ -16,7 +16,7 @@ A4 双面速查卡：正面「认证等级 L1–L4 对照表 + 对外发送前 4
 | `tools/check_card.py` | AC 校验器（TOTAL 59 checks fail-closed 参见 evidence/；示例 检查） |
 | `tools/verify_gates.py` | 印刷闸（页面框锚声明值 / OutputIntent / CMYK / TAC / 字体嵌入） |
 | `tools/make_fonts.py` | 字体实例化 + 按卡面字符集子集化 |
-| `assets/fonts/NotoSansSC-{400,500,700}.ttf` | 子集化字体（SIL OFL 1.1，可商用；源字体 Noto Sans SC） |
+| `assets/fonts/NotoSansSC-400.ttf`、`NotoSansSC-500.ttf`、`NotoSansSC-700.ttf` | 子集化字体（SIL OFL 1.1，可商用；源字体 Noto Sans SC） |
 | `evidence/` | 校验器真实运行日志 |
 
 ## How to run and test

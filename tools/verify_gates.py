@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""verify_gates.py — #3143 印刷闸（fail-closed）：页面框锚声明值 / TAC / OutputIntent / 版面词距。
+"""verify_gates.py — 印刷闸（fail-closed）：页面框锚声明值 / TAC / OutputIntent / 版面词距。
 
 G1 印刷 PDF 页面框：MediaBox=BleedBox=216×303mm，TrimBox=210×297mm（锚 spec 声明绝对值，E269 口径）
 G2 OutputIntent：GTS_PDFX + SWOP（N=4）

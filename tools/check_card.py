@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""check_card.py — #3143 会员经理速查卡 AC 校验器（fail-closed，任一 FAIL 即 exit 1）。
+"""check_card.py — 会员经理速查卡 AC 校验器（fail-closed，任一 FAIL 即 exit 1）。
 
 AC1：L1–L4 对照表 4 数据行 × 两列「能独立做什么」「怎么获得」（查 PPTX 源文件表格结构）
 AC2：背面 4 条生命周期时限 + 4 个企业微信用法（查 PPTX 背面页与 PDF 第 2 页文本）
