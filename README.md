@@ -13,7 +13,7 @@ A4 双面速查卡：正面「认证等级 L1–L4 对照表 + 对外发送前 4
 | `assets/prepress/manager_card_p1_300dpi.png` / `p2` | 印前截图（300dpi 元数据） |
 | `tools/content.py` | 内容单一正源（色板/文案/表格数据） |
 | `tools/build_all.py` | 构建管线：content → SVG + 印刷 PDF + 屏幕 PDF + PPTX + 印前截图 |
-| `tools/check_card.py` | AC 校验器（TOTAL 59 checks fail-closed 参见 evidence/；示例 检查） |
+| `tools/check_card.py` | AC 校验器（TOTAL 65 checks fail-closed 参见 evidence/；示例 检查） |
 | `tools/verify_gates.py` | 印刷闸（页面框锚声明值 / OutputIntent / CMYK / TAC / 字体嵌入） |
 | `tools/make_fonts.py` | 字体实例化 + 按卡面字符集子集化 |
 | `assets/fonts/NotoSansSC-400.ttf`、`NotoSansSC-500.ttf`、`NotoSansSC-700.ttf` | 子集化字体（SIL OFL 1.1，可商用；源字体 Noto Sans SC） |
@@ -24,8 +24,8 @@ A4 双面速查卡：正面「认证等级 L1–L4 对照表 + 对外发送前 4
 Environment used for the verification record below: Windows (bash), Python 3.13.14, venv packages: `reportlab 5.1.3`, `pymupdf 2.2`, `python-pptx 1.0.2`, `Pillow 13.0.0`, `fonttools 4.69.1`.
 
 ```bash
-# 1) AC 校验（59 项：表格结构/背面条目/字号下限/保密扫描/页面框/颜色空间）
-python tools/check_card.py        # 末行: TOTAL 59 checks, 0 FAIL；exit 0
+# 1) AC 校验（65 项：表格结构/背面条目/字号下限/保密扫描/页面框/颜色空间）
+python tools/check_card.py        # 末行: TOTAL 65 checks, 0 FAIL；exit 0
 
 # 2) 印刷闸（TrimBox/BleedBox 锚 210×297/216×303mm、OutputIntent、rgb=0、TAC、嵌入字体）
 python tools/verify_gates.py      # 期望末行: verify_gates: ALL PASS；exit 0
@@ -39,7 +39,7 @@ Fresh-run results (actual outputs, see `evidence/check_card_log.txt` and `eviden
 ```
 $ python tools/check_card.py
 ...
-TOTAL 59 checks, 0 FAIL
+TOTAL 65 checks, 0 FAIL
 
 $ python tools/verify_gates.py
 ...

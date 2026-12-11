@@ -58,7 +58,7 @@
 <text x="17.5" y="209.76061348000002" font-size="4.586" font-weight="700" fill="#1F2A44" text-anchor="start">副驾使用规则</text>
 <rect x="12.0" y="215.00000000000003" width="186.0" height="26" rx="0.0" fill="#FAF0EC" stroke="none" stroke-width="0.0"/>
 <line x1="12.0" y1="241.00000000000003" x2="198.0" y2="241.00000000000003" stroke="#E4572E" stroke-width="0.4"/>
-<text x="17.0" y="222.39277960000004" font-size="3.528" font-weight="500" fill="#2B2B2B" text-anchor="start">AI 起草内容进入「复核队列」，不得直接对外发送；复核通过后方可由本人发出。</text>
+<text x="17.0" y="222.39277960000004" font-size="3.528" font-weight="500" fill="#2B2B2B" text-anchor="start">AI 起草内容进复核队列，不得直接对外发送；复核通过后方可由本人发出。</text>
 <text x="17.0" y="231.99277960000003" font-size="3.528" font-weight="500" fill="#2B2B2B" text-anchor="start">AI 不计算金额；金额一律以工作台「会员台账」为准。</text>
 <text x="12.0" y="283.60350164" font-size="3.175" font-weight="400" fill="#1F2A44" text-anchor="start">本卡为会员经理桌面速查用，权限与规则以工作台现行配置为准。</text>
 <rect x="-3" y="287.0" width="216.0" height="13" rx="0.0" fill="#F3EFE4" stroke="none" stroke-width="0.0"/>

@@ -38,7 +38,7 @@
 <text x="44.0" y="200.20350164" font-size="3.175" font-weight="400" fill="#2B2B2B" text-anchor="start">会话侧边栏可直接查看会员资料与商机进展，无需切出会话窗口。</text>
 <rect x="12.0" y="221.40000000000003" width="26" height="7.4" rx="0.0" fill="#1F2A44" stroke="none" stroke-width="0.0"/>
 <text x="25.0" y="226.19277960000005" font-size="3.528" font-weight="700" fill="#FFFFFF" text-anchor="middle">会话存档</text>
-<text x="44.0" y="225.00350164000002" font-size="3.175" font-weight="400" fill="#2B2B2B" text-anchor="start">开启会话存档前，须单独取得会员企业的同意；未取得同意前不开启存档。</text>
+<text x="44.0" y="225.00350164000002" font-size="3.175" font-weight="400" fill="#2B2B2B" text-anchor="start">开启会话存档须单独取得同意；未取得同意前不开启存档。</text>
 <rect x="12.0" y="262.0" width="186.0" height="20" rx="0.0" fill="#FAF0EC" stroke="none" stroke-width="0.0"/>
 <line x1="12.0" y1="282.0" x2="198.0" y2="282.0" stroke="#E4572E" stroke-width="0.4"/>
 <text x="17.0" y="268.8927796" font-size="3.528" font-weight="700" fill="#E4572E" text-anchor="start">关键提醒</text>

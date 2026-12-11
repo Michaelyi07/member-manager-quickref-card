@@ -33,6 +33,12 @@ prs = Presentation(str(ROOT / "manager_card.pptx"))
 slides = list(prs.slides)
 check("pptx.slides == 2", len(slides) == 2, f"got {len(slides)}")
 
+# 保密红线：元数据不得残留作者人名（python-pptx 默认 last_modified_by 清除）
+cp = prs.core_properties
+check("pptx metadata author empty", not (cp.author or "").strip(), f"author={cp.author!r}")
+check("pptx metadata last_modified_by empty", not (cp.last_modified_by or "").strip(),
+      f"last_modified_by={cp.last_modified_by!r}")
+
 def slide_texts(slide) -> list[str]:
     out = []
     for sh in slide.shapes:
@@ -41,6 +47,13 @@ def slide_texts(slide) -> list[str]:
                 t = "".join(r.text for r in p.runs)
                 if t.strip():
                     out.append(t)
+        if getattr(sh, "has_table", False) and sh.has_table:
+            for row in sh.table.rows:
+                for cell in row.cells:
+                    for p in cell.text_frame.paragraphs:
+                        t = "".join(r.text for r in p.runs)
+                        if t.strip():
+                            out.append(t)
     return out
 
 def all_runs(slide):
@@ -49,6 +62,12 @@ def all_runs(slide):
             for p in sh.text_frame.paragraphs:
                 for r in p.runs:
                     yield r
+        if getattr(sh, "has_table", False) and sh.has_table:
+            for row in sh.table.rows:
+                for cell in row.cells:
+                    for p in cell.text_frame.paragraphs:
+                        for r in p.runs:
+                            yield r
 
 # AC3：全部 run 显式字号 >= 9pt
 bad_sizes = []
@@ -109,8 +128,7 @@ check("AI-does-not-compute-amounts rule present", "AI 不计算金额" in full_t
 phone_pat = re.compile(r"1[3-9]\d{9}|0\d{2,3}-\d{7,8}")
 name_pat = re.compile(r"[张王李赵刘陈杨黄周吴徐孙马朱胡郭何高林宋郑韩唐冯于董萧程曹袁邓许傅沈曾彭吕卢蒋蔡贾薛叶阎余潘杜戴夏钟汪田任姜范方石姚谭廖邹熊金陆郝孔白崔康毛邱秦江史顾侯邵孟龙万段雷钱汤尹黎易常武乔贺赖龚文](?=(先生|女士|老师|总|经理|主管))")
 for label, pat in (("phone number", phone_pat), ("person name + honorific", name_pat)):
-    hits_pdf = 0
-    check(f"scan zero {label} (pptx)", not pat.search(full_txt))
+    check(f"scan zero {label} (pptx incl. table cells)", not pat.search(full_txt))
 
 # ---------------------------------------------------------------- PDF 检查
 import pymupdf
@@ -118,6 +136,7 @@ import pymupdf
 doc = pymupdf.open(ROOT / "assets" / "print" / "manager_card_print.pdf")
 check("pdf.pages == 2", doc.page_count == 2, f"got {doc.page_count}")
 MM = 72.0 / 25.4
+pdf_full_txt = ""
 for i, page in enumerate(doc, 1):
     w_mm = (page.rect.width) / MM
     h_mm = (page.rect.height) / MM
@@ -128,11 +147,20 @@ for i, page in enumerate(doc, 1):
     th_mm = (tb[3] - tb[1]) / MM
     check(f"pdf page{i} TrimBox == declared 210x297mm",
           abs(tw_mm - 210.0) < 0.1 and abs(th_mm - 297.0) < 0.1, f"{tw_mm:.2f}x{th_mm:.2f}mm")
+    check(f"pdf page{i} TrimBox position centered (3mm offsets)",
+          abs(tb[0] - 3 * MM) < 0.1 * MM and abs(tb[1] - 3 * MM) < 0.1 * MM
+          and abs((page.rect.width - tb[2]) - 3 * MM) < 0.1 * MM
+          and abs((page.rect.height - tb[3]) - 3 * MM) < 0.1 * MM,
+          f"offsets=({tb[0] / MM:.2f},{tb[1] / MM:.2f},{(page.rect.width - tb[2]) / MM:.2f},{(page.rect.height - tb[3]) / MM:.2f})mm")
     bb = page.bleedbox
     check(f"pdf page{i} BleedBox == MediaBox",
           abs((bb[2] - bb[0]) / MM - 216.0) < 0.1 and abs((bb[3] - bb[1]) / MM - 303.0) < 0.1)
     txt = page.get_text()
+    pdf_full_txt += txt
     check(f"pdf page{i} carries card title", "会员经理速查卡" in txt)
+
+for label, pat in (("phone number", phone_pat), ("person name + honorific", name_pat)):
+    check(f"scan zero {label} (pdf text)", not pat.search(pdf_full_txt))
 
 # AC2 在 PDF 第 2 页复核
 if doc.page_count >= 2:

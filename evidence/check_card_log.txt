@@ -1,4 +1,6 @@
 [PASS] pptx.slides == 2 | got 2
+[PASS] pptx metadata author empty | author=''
+[PASS] pptx metadata last_modified_by empty | last_modified_by=''
 [PASS] AC3 all runs >= 9pt (source file) | min checked=9.0pt, all runs explicit
 [PASS] front has exactly 1 table | got 1
 [PASS] AC1 header has 能独立做什么 | header=['等级', '能独立做什么', '怎么获得']
@@ -35,17 +37,21 @@
 [PASS] front question verbatim: 是否含承诺或背书？
 [PASS] copilot review-queue sentence appears once | count=1
 [PASS] AI-does-not-compute-amounts rule present | count=1
-[PASS] scan zero phone number (pptx)
-[PASS] scan zero person name + honorific (pptx)
+[PASS] scan zero phone number (pptx incl. table cells)
+[PASS] scan zero person name + honorific (pptx incl. table cells)
 [PASS] pdf.pages == 2 | got 2
 [PASS] pdf page1 MediaBox == 216x303mm (trim+3mm bleed) | 216.00x303.00mm
 [PASS] pdf page1 TrimBox == declared 210x297mm | 210.00x297.00mm
+[PASS] pdf page1 TrimBox position centered (3mm offsets) | offsets=(3.00,3.00,3.00,3.00)mm
 [PASS] pdf page1 BleedBox == MediaBox
 [PASS] pdf page1 carries card title
 [PASS] pdf page2 MediaBox == 216x303mm (trim+3mm bleed) | 216.00x303.00mm
 [PASS] pdf page2 TrimBox == declared 210x297mm | 210.00x297.00mm
+[PASS] pdf page2 TrimBox position centered (3mm offsets) | offsets=(3.00,3.00,3.00,3.00)mm
 [PASS] pdf page2 BleedBox == MediaBox
 [PASS] pdf page2 carries card title
+[PASS] scan zero phone number (pdf text)
+[PASS] scan zero person name + honorific (pdf text)
 [PASS] AC2 pdf back side has: 入会后 3 个工作日内首访
 [PASS] AC2 pdf back side has: 30 天内完成能力卡与需求卡
 [PASS] AC2 pdf back side has: 每季度至少 1 次价值复盘
@@ -58,4 +64,4 @@
 [PASS] print PDF color ops: cmyk(k/fill)>0 | k_ops=102
 [PASS] no unembedded Helvetica in resources | fonts=['AAAAAA+NotoSansSC-Bold', 'AAAAAA+NotoSansSC-Medium', 'AAAAAA+NotoSansSC-Regular', 'AAAAAB+NotoSansSC-Regular']
 
-TOTAL 59 checks, 0 FAIL
+TOTAL 65 checks, 0 FAIL

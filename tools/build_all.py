@@ -441,6 +441,12 @@ def build_pptx(path):
     prs = Presentation()
     prs.slide_width = Mm(C.CARD_W)
     prs.slide_height = Mm(C.CARD_H)
+    # 保密红线：清除 python-pptx 模板默认作者元数据（审查 MAJOR-1）
+    cp = prs.core_properties
+    cp.author = ""
+    cp.last_modified_by = ""
+    cp.title = "Member Manager Quick Reference Card"
+    cp.comments = ""
     blank = prs.slide_layouts[6]
 
     # --- 正面 ---
