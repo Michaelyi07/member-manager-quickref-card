@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="210.0mm" height="297.0mm" viewBox="-4 -4 218.0 305.0" font-family="Noto Sans SC">
+<rect x="-3" y="-3" width="216.0" height="303.0" rx="0.0" fill="#FFFFFF" stroke="none" stroke-width="0.0"/>
+<rect x="-3" y="-3" width="216.0" height="29" rx="0.0" fill="#1F2A44" stroke="none" stroke-width="0.0"/>
+<rect x="-3" y="26" width="216.0" height="1.4" rx="0.0" fill="#E4572E" stroke="none" stroke-width="0.0"/>
+<text x="12.0" y="11.24814062" font-size="3.351" font-weight="500" fill="#E8DCC8" text-anchor="start">会员空间平台</text>
+<text x="12.0" y="22.20700328" font-size="6.350" font-weight="700" fill="#FFFFFF" text-anchor="start">会员经理速查卡</text>
+<text x="198.0" y="15.24814062" font-size="3.351" font-weight="500" fill="#E8DCC8" text-anchor="end">生命周期时限 × 企业微信用法</text>
+<text x="198.0" y="24.10350164" font-size="3.175" font-weight="400" fill="#E8DCC8" text-anchor="end">背面</text>
+<rect x="12.0" y="35.4" width="2.6" height="2.6" rx="0.0" fill="#E4572E" stroke="none" stroke-width="0.0"/>
+<text x="17.5" y="37.76061348" font-size="4.586" font-weight="700" fill="#1F2A44" text-anchor="start">会员生命周期关键时限</text>
+<rect x="12.0" y="42" width="4.2" height="4.2" rx="0.0" fill="#1F2A44" stroke="none" stroke-width="0.0"/>
+<text x="19.0" y="44.63741858" font-size="3.704" font-weight="700" fill="#1F2A44" text-anchor="start">入会后 3 个工作日内首访</text>
+<text x="19.0" y="50.20350164" font-size="3.175" font-weight="400" fill="#2B2B2B" text-anchor="start">新会员入驻后 3 个工作日内完成首次拜访，并在「会员速查」记录首访纪要。</text>
+<rect x="12.0" y="61" width="4.2" height="4.2" rx="0.0" fill="#E4572E" stroke="none" stroke-width="0.0"/>
+<text x="19.0" y="63.63741858" font-size="3.704" font-weight="700" fill="#1F2A44" text-anchor="start">30 天内完成能力卡与需求卡</text>
+<text x="19.0" y="69.20350164" font-size="3.175" font-weight="400" fill="#2B2B2B" text-anchor="start">入驻 30 天内补全会员企业「能力卡」与「需求卡」，两项缺一不可。</text>
+<rect x="12.0" y="80" width="4.2" height="4.2" rx="0.0" fill="#1F2A44" stroke="none" stroke-width="0.0"/>
+<text x="19.0" y="82.63741857999999" font-size="3.704" font-weight="700" fill="#1F2A44" text-anchor="start">每季度至少 1 次价值复盘</text>
+<text x="19.0" y="88.20350164" font-size="3.175" font-weight="400" fill="#2B2B2B" text-anchor="start">每季度至少组织 1 次价值复盘，回顾对接成果与下季度重点。</text>
+<rect x="12.0" y="99" width="4.2" height="4.2" rx="0.0" fill="#E4572E" stroke="none" stroke-width="0.0"/>
+<text x="19.0" y="101.63741857999999" font-size="3.704" font-weight="700" fill="#1F2A44" text-anchor="start">到期前 90 天启动续约</text>
+<text x="19.0" y="107.20350164" font-size="3.175" font-weight="400" fill="#2B2B2B" text-anchor="start">会员资格到期前 90 天启动续约沟通，同步更新权益方案。</text>
+<line x1="26.0" y1="126" x2="184.0" y2="126" stroke="#C7CAD0" stroke-width="0.8"/>
+<circle cx="26.0" cy="127.6" r="2.2" fill="#1F2A44"/>
+<circle cx="74.0" cy="127.6" r="2.2" fill="#E4572E"/>
+<circle cx="136.0" cy="127.6" r="2.2" fill="#1F2A44"/>
+<circle cx="184.0" cy="127.6" r="2.2" fill="#E4572E"/>
+<rect x="12.0" y="141.4" width="2.6" height="2.6" rx="0.0" fill="#E4572E" stroke="none" stroke-width="0.0"/>
+<text x="17.5" y="143.76061348" font-size="4.586" font-weight="700" fill="#1F2A44" text-anchor="start">企业微信 4 个用法</text>
+<rect x="12.0" y="147" width="26" height="7.4" rx="0.0" fill="#1F2A44" stroke="none" stroke-width="0.0"/>
+<text x="25.0" y="151.79277960000002" font-size="3.528" font-weight="700" fill="#FFFFFF" text-anchor="middle">客户联系</text>
+<text x="44.0" y="150.60350164" font-size="3.175" font-weight="400" fill="#2B2B2B" text-anchor="start">使用企业认证的企业微信添加会员联系人，会话自动关联会员档案。</text>
+<rect x="12.0" y="171.8" width="26" height="7.4" rx="0.0" fill="#1F2A44" stroke="none" stroke-width="0.0"/>
+<text x="25.0" y="176.59277960000003" font-size="3.528" font-weight="700" fill="#FFFFFF" text-anchor="middle">离职继承</text>
+<text x="44.0" y="175.40350164" font-size="3.175" font-weight="400" fill="#2B2B2B" text-anchor="start">会员经理离职时，客户关系由管理后台继承给接任者，接任者完成交接确认后继续服务。</text>
+<rect x="12.0" y="196.60000000000002" width="26" height="7.4" rx="0.0" fill="#1F2A44" stroke="none" stroke-width="0.0"/>
+<text x="25.0" y="201.39277960000004" font-size="3.528" font-weight="700" fill="#FFFFFF" text-anchor="middle">侧边栏</text>
+<text x="44.0" y="200.20350164" font-size="3.175" font-weight="400" fill="#2B2B2B" text-anchor="start">会话侧边栏可直接查看会员资料与商机进展，无需切出会话窗口。</text>
+<rect x="12.0" y="221.40000000000003" width="26" height="7.4" rx="0.0" fill="#1F2A44" stroke="none" stroke-width="0.0"/>
+<text x="25.0" y="226.19277960000005" font-size="3.528" font-weight="700" fill="#FFFFFF" text-anchor="middle">会话存档</text>
+<text x="44.0" y="225.00350164000002" font-size="3.175" font-weight="400" fill="#2B2B2B" text-anchor="start">开启会话存档前，须单独取得会员企业的同意；未取得同意前不开启存档。</text>
+<rect x="12.0" y="262.0" width="186.0" height="20" rx="0.0" fill="#FAF0EC" stroke="none" stroke-width="0.0"/>
+<line x1="12.0" y1="282.0" x2="198.0" y2="282.0" stroke="#E4572E" stroke-width="0.4"/>
+<text x="17.0" y="268.8927796" font-size="3.528" font-weight="700" fill="#E4572E" text-anchor="start">关键提醒</text>
+<text x="17.0" y="274.8927796" font-size="3.528" font-weight="500" fill="#2B2B2B" text-anchor="start">对外发送一律先过「对外发送前 4 问」；AI 起草内容先进「复核队列」；会话存档须单独取得会员企业同意。</text>
+<rect x="-3" y="287.0" width="216.0" height="13" rx="0.0" fill="#F3EFE4" stroke="none" stroke-width="0.0"/>
+<line x1="12.0" y1="287.0" x2="198.0" y2="287.0" stroke="#C7CAD0" stroke-width="0.3"/>
+<text x="12.0" y="294.00350163999997" font-size="3.175" font-weight="400" fill="#1F2A44" text-anchor="start">会员空间平台 · 分岗培训材料 · 会员经理速查卡（背面） · A4 双面 · CMYK / 3mm 出血 · 内容为虚构示例</text>
+</svg>

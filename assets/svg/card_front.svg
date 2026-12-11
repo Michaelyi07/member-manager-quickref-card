@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="210.0mm" height="297.0mm" viewBox="-4 -4 218.0 305.0" font-family="Noto Sans SC">
+<rect x="-3" y="-3" width="216.0" height="303.0" rx="0.0" fill="#FFFFFF" stroke="none" stroke-width="0.0"/>
+<rect x="-3" y="-3" width="216.0" height="29" rx="0.0" fill="#1F2A44" stroke="none" stroke-width="0.0"/>
+<rect x="-3" y="26" width="216.0" height="1.4" rx="0.0" fill="#E4572E" stroke="none" stroke-width="0.0"/>
+<text x="12.0" y="11.24814062" font-size="3.351" font-weight="500" fill="#E8DCC8" text-anchor="start">会员空间平台</text>
+<text x="12.0" y="22.20700328" font-size="6.350" font-weight="700" fill="#FFFFFF" text-anchor="start">会员经理速查卡</text>
+<text x="198.0" y="15.24814062" font-size="3.351" font-weight="500" fill="#E8DCC8" text-anchor="end">认证等级 × 对外发送规则</text>
+<text x="198.0" y="24.10350164" font-size="3.175" font-weight="400" fill="#E8DCC8" text-anchor="end">正面</text>
+<rect x="12.0" y="35.4" width="2.6" height="2.6" rx="0.0" fill="#E4572E" stroke="none" stroke-width="0.0"/>
+<text x="17.5" y="37.76061348" font-size="4.586" font-weight="700" fill="#1F2A44" text-anchor="start">认证等级 L1–L4 对照表</text>
+<rect x="12.0" y="43" width="186.0" height="8.0" rx="0.0" fill="#1F2A44" stroke="none" stroke-width="0.0"/>
+<text x="15.0" y="48.192779599999994" font-size="3.528" font-weight="700" fill="#FFFFFF" text-anchor="start">等级</text>
+<text x="45.0" y="48.192779599999994" font-size="3.528" font-weight="700" fill="#FFFFFF" text-anchor="start">能独立做什么</text>
+<text x="125.0" y="48.192779599999994" font-size="3.528" font-weight="700" fill="#FFFFFF" text-anchor="start">怎么获得</text>
+<line x1="12.0" y1="66.4" x2="198.0" y2="66.4" stroke="#C7CAD0" stroke-width="0.3"/>
+<text x="15.0" y="56.4927796" font-size="3.528" font-weight="700" fill="#1F2A44" text-anchor="start">L1 · 能接待</text>
+<text x="45.0" y="56.4927796" font-size="3.528" font-weight="400" fill="#2B2B2B" text-anchor="start">首访接待与常见咨询应答；在工作台「会话」</text>
+<text x="45.0" y="61.8927796" font-size="3.528" font-weight="400" fill="#2B2B2B" text-anchor="start">里发起与跟进会员沟通。</text>
+<text x="125.0" y="56.4927796" font-size="3.528" font-weight="400" fill="#2B2B2B" text-anchor="start">完成《入岗第一课》并通过接待情景演练，</text>
+<text x="125.0" y="61.8927796" font-size="3.528" font-weight="400" fill="#2B2B2B" text-anchor="start">认证后即生效。</text>
+<rect x="12.0" y="66.4" width="186.0" height="20.800000000000004" rx="0.0" fill="#F3EFE4" stroke="none" stroke-width="0.0"/>
+<line x1="12.0" y1="87.20000000000002" x2="198.0" y2="87.20000000000002" stroke="#C7CAD0" stroke-width="0.3"/>
+<text x="15.0" y="71.8927796" font-size="3.528" font-weight="700" fill="#1F2A44" text-anchor="start">L2 · 能维护</text>
+<text x="45.0" y="71.8927796" font-size="3.528" font-weight="400" fill="#2B2B2B" text-anchor="start">维护会员资料，更新「能力卡」与「需求卡」</text>
+<text x="45.0" y="77.2927796" font-size="3.528" font-weight="400" fill="#2B2B2B" text-anchor="start">；按「对外发送前 4 问」发起基础资料的对外</text>
+<text x="45.0" y="82.6927796" font-size="3.528" font-weight="400" fill="#2B2B2B" text-anchor="start">发送。</text>
+<text x="125.0" y="71.8927796" font-size="3.528" font-weight="400" fill="#2B2B2B" text-anchor="start">通过维护实操考核，并由 1 名 L4 带教复核</text>
+<text x="125.0" y="77.2927796" font-size="3.528" font-weight="400" fill="#2B2B2B" text-anchor="start">确认后授证。</text>
+<line x1="12.0" y1="102.60000000000002" x2="198.0" y2="102.60000000000002" stroke="#C7CAD0" stroke-width="0.3"/>
+<text x="15.0" y="92.69277960000001" font-size="3.528" font-weight="700" fill="#1F2A44" text-anchor="start">L3 · 能撮合</text>
+<text x="45.0" y="92.69277960000001" font-size="3.528" font-weight="400" fill="#2B2B2B" text-anchor="start">资源对接与商机撮合；在「商机看板」推进合</text>
+<text x="45.0" y="98.09277960000001" font-size="3.528" font-weight="400" fill="#2B2B2B" text-anchor="start">作意向；组织季度价值复盘。</text>
+<text x="125.0" y="92.69277960000001" font-size="3.528" font-weight="400" fill="#2B2B2B" text-anchor="start">提交撮合案例并通过评审，由平台运营团队</text>
+<text x="125.0" y="98.09277960000001" font-size="3.528" font-weight="400" fill="#2B2B2B" text-anchor="start">授证。</text>
+<rect x="12.0" y="102.60000000000002" width="186.0" height="15.4" rx="0.0" fill="#F3EFE4" stroke="none" stroke-width="0.0"/>
+<line x1="12.0" y1="118.00000000000003" x2="198.0" y2="118.00000000000003" stroke="#C7CAD0" stroke-width="0.3"/>
+<text x="15.0" y="108.09277960000001" font-size="3.528" font-weight="700" fill="#1F2A44" text-anchor="start">L4 · 能带教</text>
+<text x="45.0" y="108.09277960000001" font-size="3.528" font-weight="400" fill="#2B2B2B" text-anchor="start">带教新会员经理；复核对外发送内容；对涉及</text>
+<text x="45.0" y="113.49277960000002" font-size="3.528" font-weight="400" fill="#2B2B2B" text-anchor="start">敏感需求的发送行使终审。</text>
+<text x="125.0" y="108.09277960000001" font-size="3.528" font-weight="400" fill="#2B2B2B" text-anchor="start">年度带教评定达标，并完成带教工作坊后授</text>
+<text x="125.0" y="113.49277960000002" font-size="3.528" font-weight="400" fill="#2B2B2B" text-anchor="start">证。</text>
+<line x1="12.0" y1="43" x2="198.0" y2="43" stroke="#1F2A44" stroke-width="0.5"/>
+<rect x="12.0" y="127.40000000000003" width="2.6" height="2.6" rx="0.0" fill="#E4572E" stroke="none" stroke-width="0.0"/>
+<text x="17.5" y="129.76061348000002" font-size="4.586" font-weight="700" fill="#1F2A44" text-anchor="start">对外发送前 4 问</text>
+<circle cx="14.2" cy="137.00000000000003" r="1.8" fill="#E4572E"/>
+<text x="19.0" y="137.03741858000004" font-size="3.704" font-weight="700" fill="#1F2A44" text-anchor="start">1. 是否 L2 及以上？</text>
+<text x="19.0" y="142.20350164" font-size="3.175" font-weight="400" fill="#2B2B2B" text-anchor="start">低于 L2 不发起对外发送，转交 L2 及以上同事办理。</text>
+<circle cx="14.2" cy="153.00000000000003" r="1.8" fill="#E4572E"/>
+<text x="19.0" y="153.03741858000004" font-size="3.704" font-weight="700" fill="#1F2A44" text-anchor="start">2. 是否已经复核？</text>
+<text x="19.0" y="158.20350164" font-size="3.175" font-weight="400" fill="#2B2B2B" text-anchor="start">未经 L4 复核的内容不入发送队列，先送「复核队列」。</text>
+<circle cx="14.2" cy="169.00000000000003" r="1.8" fill="#E4572E"/>
+<text x="19.0" y="169.03741858000004" font-size="3.704" font-weight="700" fill="#1F2A44" text-anchor="start">3. 是否涉及敏感需求？</text>
+<text x="19.0" y="174.20350164" font-size="3.175" font-weight="400" fill="#2B2B2B" text-anchor="start">涉及敏感需求时提交 L4 终审，不在会话里直接答复。</text>
+<circle cx="14.2" cy="185.00000000000003" r="1.8" fill="#E4572E"/>
+<text x="19.0" y="185.03741858000004" font-size="3.704" font-weight="700" fill="#1F2A44" text-anchor="start">4. 是否含承诺或背书？</text>
+<text x="19.0" y="190.20350164" font-size="3.175" font-weight="400" fill="#2B2B2B" text-anchor="start">不代替平台作出承诺或背书，口径以工作台公示条款为准。</text>
+<rect x="12.0" y="207.40000000000003" width="2.6" height="2.6" rx="0.0" fill="#E4572E" stroke="none" stroke-width="0.0"/>
+<text x="17.5" y="209.76061348000002" font-size="4.586" font-weight="700" fill="#1F2A44" text-anchor="start">副驾使用规则</text>
+<rect x="12.0" y="215.00000000000003" width="186.0" height="26" rx="0.0" fill="#FAF0EC" stroke="none" stroke-width="0.0"/>
+<line x1="12.0" y1="241.00000000000003" x2="198.0" y2="241.00000000000003" stroke="#E4572E" stroke-width="0.4"/>
+<text x="17.0" y="222.39277960000004" font-size="3.528" font-weight="500" fill="#2B2B2B" text-anchor="start">AI 起草内容进入「复核队列」，不得直接对外发送；复核通过后方可由本人发出。</text>
+<text x="17.0" y="231.99277960000003" font-size="3.528" font-weight="500" fill="#2B2B2B" text-anchor="start">AI 不计算金额；金额一律以工作台「会员台账」为准。</text>
+<text x="12.0" y="283.60350164" font-size="3.175" font-weight="400" fill="#1F2A44" text-anchor="start">本卡为会员经理桌面速查用，权限与规则以工作台现行配置为准。</text>
+<rect x="-3" y="287.0" width="216.0" height="13" rx="0.0" fill="#F3EFE4" stroke="none" stroke-width="0.0"/>
+<line x1="12.0" y1="287.0" x2="198.0" y2="287.0" stroke="#C7CAD0" stroke-width="0.3"/>
+<text x="12.0" y="294.00350163999997" font-size="3.175" font-weight="400" fill="#1F2A44" text-anchor="start">会员空间平台 · 分岗培训材料 · 会员经理速查卡（正面） · A4 双面 · CMYK / 3mm 出血 · 内容为虚构示例</text>
+</svg>

@@ -1,0 +1,12 @@
+# 本地过程件不入库（显式排除，E250）
+_charset.txt
+_inst_*.ttf
+evidence/submit_*.py
+evidence/precheck_result_*.json
+evidence/precheck_bak*
+evidence/waiter_result_*.json
+evidence/solution_post_*.json
+solution_text.txt
+delivery_brief.md
+__pycache__/
+*.pyc

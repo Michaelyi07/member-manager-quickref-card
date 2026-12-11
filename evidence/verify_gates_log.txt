@@ -1,0 +1,17 @@
+[PASS] G1 p1 TrimBox=210x297 | 210.00x297.00
+[PASS] G1 p1 BleedBox=216x303 | 216.00x303.00
+[PASS] G1 p2 TrimBox=210x297 | 210.00x297.00
+[PASS] G1 p2 BleedBox=216x303 | 216.00x303.00
+[PASS] G2 OutputIntents present
+[PASS] G2 GTS_PDFX
+[PASS] G3 rgb operators == 0 | rgb_ops=0
+[PASS] G3 zero raster objects (all vector) | images=0
+[PASS] G4 TAC navy <= 320% | 165.9%
+[PASS] G4 TAC cream <= 320% | 28.0%
+[PASS] G4 TAC accent <= 320% | 152.2%
+[PASS] G4 TAC paper <= 320% | 0.0%
+[PASS] G4 TAC ink <= 320% | 83.0%
+[PASS] G5 no Helvetica | fonts=['AAAAAA+NotoSansSC-Bold', 'AAAAAA+NotoSansSC-Medium', 'AAAAAA+NotoSansSC-Regular', 'AAAAAB+NotoSansSC-Regular']
+[PASS] G5 NotoSansSC embedded | fonts=['AAAAAA+NotoSansSC-Bold', 'AAAAAA+NotoSansSC-Medium', 'AAAAAA+NotoSansSC-Regular', 'AAAAAB+NotoSansSC-Regular']
+
+verify_gates: ALL PASS

@@ -1,0 +1,61 @@
+[PASS] pptx.slides == 2 | got 2
+[PASS] AC3 all runs >= 9pt (source file) | min checked=9.0pt, all runs explicit
+[PASS] front has exactly 1 table | got 1
+[PASS] AC1 header has 能独立做什么 | header=['等级', '能独立做什么', '怎么获得']
+[PASS] AC1 header has 怎么获得 | header=['等级', '能独立做什么', '怎么获得']
+[PASS] AC1 table has 4 data rows | got 4
+[PASS] AC1 row label L1 | labels=['L1 · 能接待', 'L2 · 能维护', 'L3 · 能撮合', 'L4 · 能带教']
+[PASS] AC1 row label L2 | labels=['L1 · 能接待', 'L2 · 能维护', 'L3 · 能撮合', 'L4 · 能带教']
+[PASS] AC1 row label L3 | labels=['L1 · 能接待', 'L2 · 能维护', 'L3 · 能撮合', 'L4 · 能带教']
+[PASS] AC1 row label L4 | labels=['L1 · 能接待', 'L2 · 能维护', 'L3 · 能撮合', 'L4 · 能带教']
+[PASS] AC1 both named columns filled in all 4 rows
+[PASS] AC1 level name 能接待 verbatim | labels=['L1 · 能接待', 'L2 · 能维护', 'L3 · 能撮合', 'L4 · 能带教']
+[PASS] AC1 level name 能维护 verbatim | labels=['L1 · 能接待', 'L2 · 能维护', 'L3 · 能撮合', 'L4 · 能带教']
+[PASS] AC1 level name 能撮合 verbatim | labels=['L1 · 能接待', 'L2 · 能维护', 'L3 · 能撮合', 'L4 · 能带教']
+[PASS] AC1 level name 能带教 verbatim | labels=['L1 · 能接待', 'L2 · 能维护', 'L3 · 能撮合', 'L4 · 能带教']
+[PASS] AC2 time limit lead-entry x1: 入会后 3 个工作日内首访 | para-exact=1
+[PASS] AC2 time limit verbatim present: 入会后 3 个工作日内首访
+[PASS] AC2 time limit lead-entry x1: 30 天内完成能力卡与需求卡 | para-exact=1
+[PASS] AC2 time limit verbatim present: 30 天内完成能力卡与需求卡
+[PASS] AC2 time limit lead-entry x1: 每季度至少 1 次价值复盘 | para-exact=1
+[PASS] AC2 time limit verbatim present: 每季度至少 1 次价值复盘
+[PASS] AC2 time limit lead-entry x1: 到期前 90 天启动续约 | para-exact=1
+[PASS] AC2 time limit verbatim present: 到期前 90 天启动续约
+[PASS] AC2 WeCom case entry x1: 客户联系 | para-exact=1
+[PASS] AC2 WeCom case verbatim present: 客户联系
+[PASS] AC2 WeCom case entry x1: 离职继承 | para-exact=1
+[PASS] AC2 WeCom case verbatim present: 离职继承
+[PASS] AC2 WeCom case entry x1: 侧边栏 | para-exact=1
+[PASS] AC2 WeCom case verbatim present: 侧边栏
+[PASS] AC2 WeCom case entry x1: 会话存档 | para-exact=1
+[PASS] AC2 WeCom case verbatim present: 会话存档
+[PASS] front question verbatim: 是否 L2 及以上？
+[PASS] front question verbatim: 是否已经复核？
+[PASS] front question verbatim: 是否涉及敏感需求？
+[PASS] front question verbatim: 是否含承诺或背书？
+[PASS] copilot review-queue sentence appears once | count=1
+[PASS] AI-does-not-compute-amounts rule present | count=1
+[PASS] scan zero phone number (pptx)
+[PASS] scan zero person name + honorific (pptx)
+[PASS] pdf.pages == 2 | got 2
+[PASS] pdf page1 MediaBox == 216x303mm (trim+3mm bleed) | 216.00x303.00mm
+[PASS] pdf page1 TrimBox == declared 210x297mm | 210.00x297.00mm
+[PASS] pdf page1 BleedBox == MediaBox
+[PASS] pdf page1 carries card title
+[PASS] pdf page2 MediaBox == 216x303mm (trim+3mm bleed) | 216.00x303.00mm
+[PASS] pdf page2 TrimBox == declared 210x297mm | 210.00x297.00mm
+[PASS] pdf page2 BleedBox == MediaBox
+[PASS] pdf page2 carries card title
+[PASS] AC2 pdf back side has: 入会后 3 个工作日内首访
+[PASS] AC2 pdf back side has: 30 天内完成能力卡与需求卡
+[PASS] AC2 pdf back side has: 每季度至少 1 次价值复盘
+[PASS] AC2 pdf back side has: 到期前 90 天启动续约
+[PASS] AC2 pdf back side has: 客户联系
+[PASS] AC2 pdf back side has: 离职继承
+[PASS] AC2 pdf back side has: 侧边栏
+[PASS] AC2 pdf back side has: 会话存档
+[PASS] print PDF color ops: rgb==0 | rgb_ops=0
+[PASS] print PDF color ops: cmyk(k/fill)>0 | k_ops=102
+[PASS] no unembedded Helvetica in resources | fonts=['AAAAAA+NotoSansSC-Bold', 'AAAAAA+NotoSansSC-Medium', 'AAAAAA+NotoSansSC-Regular', 'AAAAAB+NotoSansSC-Regular']
+
+TOTAL 59 checks, 0 FAIL
